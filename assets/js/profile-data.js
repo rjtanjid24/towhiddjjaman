@@ -9,7 +9,7 @@ const SITE_DATA = {
         banglaName: "মোঃ তৌহিদুজ্জামান",
         designation: "Assistant Director",
         department: "Office of the Admission and Information Division",
-        institution: "International Standard University (ISU)",
+        institution: "International Standard University",
         portrait: "assets/images/profile/main-portrait.jpg",
         portraitFallback: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
         heroDefaultBg: "assets/images/profile/hero_image.jpg",
