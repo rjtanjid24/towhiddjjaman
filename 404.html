@@ -1,21 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex">
-<title>Page not found | Md. Towhiddjjaman</title>
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found | Md. Towhiddjjaman</title>
+    <meta name="robots" content="noindex, follow">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A2647',
+                        secondary: '#144272',
+                        accent: '#F5B800',
+                        accentHover: '#D9A300',
+                        light: '#F8FAFC',
+                        dark: '#061529',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                        bangla: ['Hind Siliguri', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body>
-<main class="error"><div>
-<p class="code">404</p>
-<h1>Page not found</h1>
-<p>The address may be wrong, or the page may have moved.</p>
-<p lang="bn">ঠিকানাটি ভুল হতে পারে, অথবা পেজটি সরিয়ে নেওয়া হয়েছে।</p>
-<div class="actions"><a class="btn btn-navy" href="/">Go to home page</a><a class="btn btn-line" href="/bn/" lang="bn">বাংলা হোমপেজে যান</a></div>
-</div></main>
+<body class="font-sans bg-light text-slate-800 antialiased min-h-screen flex flex-col justify-between selection:bg-accent selection:text-primary">
+
+    <!-- Top Header -->
+    <header class="bg-white border-b border-slate-200/80 py-4 px-6">
+        <div class="container mx-auto max-w-5xl flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2.5 group">
+                <span class="w-9 h-9 rounded-lg bg-primary text-accent font-serif font-bold flex items-center justify-center text-lg shadow-sm group-hover:bg-accent group-hover:text-primary transition">T</span>
+                <div>
+                    <span class="text-xl font-serif font-bold text-primary tracking-tight block leading-none">
+                        Towhiddjjaman<span class="text-accent">.</span>
+                    </span>
+                    <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase block mt-0.5">Assistant Director • TVET Consultant</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="text-sm font-bold text-primary hover:text-secondary inline-flex items-center gap-2">
+                <i class="fas fa-arrow-left text-xs"></i>
+                <span>Back to Portfolio</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main 404 Content -->
+    <main class="flex-1 flex items-center justify-center px-6 py-16">
+        <div class="max-w-2xl w-full text-center">
+            <div class="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-primary text-accent text-3xl shadow-lg mb-6">
+                <i class="fas fa-compass"></i>
+            </div>
+
+            <p class="text-xs font-extrabold uppercase tracking-widest text-secondary bg-primary/5 inline-block px-3.5 py-1.5 rounded-full mb-3">
+                Error 404 • Page Not Found
+            </p>
+
+            <h1 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-4">
+                পাতাটি খুঁজে পাওয়া যায়নি
+            </h1>
+
+            <p class="text-slate-600 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-8">
+                The page or link you followed may have been moved, renamed, or is temporarily unavailable. You can jump directly to any section of <strong>Md. Towhiddjjaman’s</strong> portfolio below.
+            </p>
+
+            <!-- Primary Actions -->
+            <div class="flex flex-wrap items-center justify-center gap-4 mb-12">
+                <a href="index.html" class="px-7 py-3.5 bg-primary text-white font-bold rounded-xl hover:bg-accent hover:text-primary transition shadow-md inline-flex items-center gap-2">
+                    <i class="fas fa-home"></i>
+                    <span>Go to Homepage</span>
+                </a>
+                <a href="mailto:hello@towhiddjjaman.com" class="px-7 py-3.5 bg-white border border-slate-300 text-primary font-bold rounded-xl hover:border-primary transition shadow-sm inline-flex items-center gap-2">
+                    <i class="fas fa-envelope text-accent"></i>
+                    <span>Contact Direct</span>
+                </a>
+            </div>
+
+            <!-- Quick Section Jump Links -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm text-left">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4">Quick Portfolio Sections</h2>
+                <div class="grid sm:grid-cols-2 gap-3 text-sm font-semibold">
+                    <a href="index.html#about" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                        <span><span class="text-accent mr-2">&raquo;</span> About &amp; Journey</span>
+                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                    </a>
+                    <a href="index.html#leadership" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                        <span><span class="text-accent mr-2">&raquo;</span> Leadership &amp; ISU Role</span>
+                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                    </a>
+                    <a href="index.html#gallery" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                        <span><span class="text-accent mr-2">&raquo;</span> Event Gallery</span>
+                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                    </a>
+                    <a href="index.html#media" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                        <span><span class="text-accent mr-2">&raquo;</span> Featured Media &amp; Talks</span>
+                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-slate-400 text-xs py-6 px-6 border-t-4 border-accent">
+        <div class="container mx-auto max-w-5xl flex flex-col sm:flex-row justify-between items-center gap-2">
+            <p>&copy; 2026 Md. Towhiddjjaman. All Rights Reserved.</p>
+            <p>Email: <a href="mailto:hello@towhiddjjaman.com" class="text-accent hover:underline">hello@towhiddjjaman.com</a></p>
+        </div>
+    </footer>
 </body>
 </html>
