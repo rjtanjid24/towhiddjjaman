@@ -12,7 +12,7 @@ const SITE_DATA = {
         institution: "International Standard University (ISU)",
         portrait: "assets/images/profile/main-portrait.jpg",
         portraitFallback: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
-        heroDefaultBg: "assets/images/profile/hero-bg.jpg",
+        heroDefaultBg: "assets/images/profile/hero_image.jpg",
         email: "hello@towhiddjjaman.com",
         isuEmail: "towhiddjjaman@isu.ac.bd",
         phoneNote: "Available upon request",
@@ -35,7 +35,7 @@ const SITE_DATA = {
         },
         {
             name: "Towhid Associates",
-            role: "Founder & Consultant",
+            role: "Founder & Principal Consultant",
             category: "Consultancy",
             logo: "assets/images/logos/towhid-associates-logo.png",
             fallbackIcon: "fa-handshake",
@@ -74,7 +74,7 @@ const SITE_DATA = {
             url: "#about"
         },
         {
-            name: "ATN Bangla",
+            name: "ATN Bangla & ATN News",
             role: "Featured TVET Consultant & Guest",
             category: "National Television",
             logo: "assets/images/logos/atn-logo.png",
