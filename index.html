@@ -3,11 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="assets/images/profile/main-portrait.jpg">
     <title>Md. Towhiddjjaman | Assistant Director at ISU, TVET Consultant & Public Speaker</title>
     <meta name="description" content="Official portfolio of Md. Towhiddjjaman — Assistant Director at International Standard University (ISU), TVET Consultant, Public Speaker, Chairman of Fulbaria ICT Training Institute, and Founder of Towhid Associates & eBoiBitan.">
     <meta name="keywords" content="Md. Towhiddjjaman, Md. Towhidujjaman, মোঃ তৌহিদুজ্জামান, Assistant Director ISU, International Standard University, TVET Consultant Bangladesh, Public Speaker Bangladesh, Towhid Associates, Fulbaria ICT Training Institute, eBoiBitan, SEIP BK-TTC">
     <meta name="author" content="Md. Towhiddjjaman">
     <link rel="canonical" href="https://towhiddjjaman.com/">
+    <meta name="theme-color" content="#0A2647">
+    <link rel="manifest" href="site.webmanifest">
 
     <!-- Open Graph / Social Meta -->
     <meta property="og:type" content="website">
@@ -150,10 +153,6 @@
             background: #94a3b8;
         }
 
-        /* Smooth crossfade + subtle zoom for Hero gallery slideshow */
-        .hero-slide-layer {
-            transition: opacity 1.4s ease-in-out, transform 8s ease-out;
-        }
     </style>
 </head>
 <body class="font-sans text-slate-800 antialiased bg-light selection:bg-accent selection:text-primary">
@@ -205,11 +204,16 @@
 
     <!-- Hero Section (Auto-Swapping Gallery Slideshow Background) -->
     <header class="relative bg-primary pt-32 pb-20 lg:pt-40 lg:pb-28 px-6 overflow-hidden">
-        <!-- Dynamic Auto-Swapping Gallery Background Container -->
-        <div id="hero-slideshow-container" class="absolute inset-0 z-0 overflow-hidden" aria-hidden="true"></div>
+        <!-- Static Responsive Hero Background Image -->
+        <div class="absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+            <img src="assets/images/profile/hero_image.jpg"
+                 onerror="this.onerror=null;this.src='assets/images/gallery/meetup_d_25.jpg';"
+                 alt="Md. Towhiddjjaman Background"
+                 class="w-full h-full object-cover object-center opacity-30 sm:opacity-35">
+        </div>
 
-        <!-- Deep Executive Gradient Overlay -->
-        <div class="absolute inset-0 bg-gradient-to-br from-dark/95 via-primary/90 to-secondary/85 z-[1]"></div>
+        <!-- Balanced Executive Gradient Overlay (keeps text crisp while image stays visible) -->
+        <div class="absolute inset-0 bg-gradient-to-br from-dark/85 via-primary/80 to-secondary/75 z-[1]"></div>
         <div class="absolute -right-24 -top-24 w-96 h-96 bg-accent/10 rounded-full blur-3xl z-[1]"></div>
 
         <div class="container mx-auto max-w-6xl relative z-10">
@@ -244,14 +248,7 @@
                         </a>
                     </div>
 
-                    <!-- Live Hero Slide Indicator & Caption -->
-                    <div class="mt-8 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-300">
-                        <div class="flex items-center gap-2 truncate max-w-full">
-                            <i class="fas fa-camera text-accent"></i>
-                            <span id="hero-slide-caption" class="truncate">Event Highlights</span>
-                        </div>
-                        <div id="hero-slide-dots" class="flex items-center gap-1.5 shrink-0"></div>
-                    </div>
+
                 </div>
 
                 <!-- Hero Profile Card -->
@@ -798,76 +795,6 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // 0. Hero Auto-Swapping Slideshow from GALLERY_DATA
-        function initHeroSlideshow() {
-            const container = document.getElementById('hero-slideshow-container');
-            const captionEl = document.getElementById('hero-slide-caption');
-            const dotsEl = document.getElementById('hero-slide-dots');
-            if (!container || typeof GALLERY_DATA === 'undefined') return;
-
-            const heroSlides = GALLERY_DATA.filter(item => item.showInHero !== false);
-            if (!heroSlides.length) return;
-
-            let activeSlide = 0;
-
-            container.innerHTML = heroSlides.map((slide, idx) => `
-                <img src="${slide.src}"
-                     onerror="this.onerror=null;this.src='${slide.fallback}';"
-                     alt="${slide.title}"
-                     class="hero-slide-layer absolute inset-0 w-full h-full object-cover ${idx === 0 ? 'opacity-25 scale-105' : 'opacity-0 scale-100'}">
-            `).join('');
-
-            dotsEl.innerHTML = heroSlides.map((_, idx) => `
-                <button type="button"
-                        data-hero-dot="${idx}"
-                        aria-label="Show slide ${idx + 1}"
-                        class="h-1.5 rounded-full transition-all duration-300 ${idx === 0 ? 'w-6 bg-accent' : 'w-2 bg-white/35 hover:bg-white/60'}"></button>
-            `).join('');
-
-            const slideImgs = container.querySelectorAll('.hero-slide-layer');
-            const dotBtns = dotsEl.querySelectorAll('button');
-
-            function showHeroSlide(index) {
-                activeSlide = index;
-                slideImgs.forEach((img, idx) => {
-                    if (idx === index) {
-                        img.classList.remove('opacity-0', 'scale-100');
-                        img.classList.add('opacity-25', 'scale-105');
-                    } else {
-                        img.classList.remove('opacity-25', 'scale-105');
-                        img.classList.add('opacity-0', 'scale-100');
-                    }
-                });
-
-                dotBtns.forEach((dot, idx) => {
-                    if (idx === index) {
-                        dot.classList.remove('w-2', 'bg-white/35');
-                        dot.classList.add('w-6', 'bg-accent');
-                    } else {
-                        dot.classList.remove('w-6', 'bg-accent');
-                        dot.classList.add('w-2', 'bg-white/35');
-                    }
-                });
-
-                if (captionEl) {
-                    captionEl.textContent = `${heroSlides[index].title} — ${heroSlides[index].location}`;
-                }
-            }
-
-            dotBtns.forEach(dot => {
-                dot.addEventListener('click', () => {
-                    showHeroSlide(Number(dot.dataset.heroDot));
-                });
-            });
-
-            showHeroSlide(0);
-
-            setInterval(() => {
-                const nextIndex = (activeSlide + 1) % heroSlides.length;
-                showHeroSlide(nextIndex);
-            }, 4500);
-        }
-
         // 1. Render Institutional Leadership, Associations & Media Features
         function renderAffiliations() {
             const container = document.getElementById('affiliations-grid');
@@ -1154,7 +1081,6 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            initHeroSlideshow();
             renderAffiliations();
             renderLeadershipCards();
             renderGallery();
