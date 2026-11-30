@@ -1,0 +1,15 @@
+{
+ "name": "Md. Towhiddjjaman",
+ "short_name": "Towhiddjjaman",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#0C2340",
+ "icons": [
+  {
+   "src": "/assets/img/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
