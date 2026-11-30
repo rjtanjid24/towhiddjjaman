@@ -35,7 +35,7 @@ const SITE_DATA = {
         },
         {
             name: "Towhid Associates",
-            role: "Founder & Principal Consultant",
+            role: "Founder & Consultant",
             category: "Consultancy",
             logo: "assets/images/logos/towhid-associates-logo.png",
             fallbackIcon: "fa-handshake",
@@ -74,7 +74,7 @@ const SITE_DATA = {
             url: "#about"
         },
         {
-            name: "ATN Bangla & ATN News",
+            name: "ATN Bangla",
             role: "Featured TVET Consultant & Guest",
             category: "National Television",
             logo: "assets/images/logos/atn-logo.png",
