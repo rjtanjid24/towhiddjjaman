@@ -6,6 +6,12 @@
     <title>404 — Page Not Found | Md. Towhiddjjaman</title>
     <meta name="robots" content="noindex, follow">
 
+    <!-- Link Preview / Open Graph Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Volunteer ID Verification | Career Meetup Dhaka 2026">
+    <meta property="og:description" content="Official volunteer verification card for Career Meetup Dhaka 2026 by Towhid Associates (18 December 2026, YESDI Campus, Savar).">
+    <meta property="og:site_name" content="Md. Towhiddjjaman | Towhid Associates">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -44,7 +50,7 @@
     <!-- Top Header -->
     <header class="bg-white border-b border-slate-200/80 py-4 px-6">
         <div class="container mx-auto max-w-5xl flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-2.5 group">
+            <a href="/index.html" class="flex items-center gap-2.5 group">
                 <span class="w-9 h-9 rounded-lg bg-primary text-accent font-serif font-bold flex items-center justify-center text-lg shadow-sm group-hover:bg-accent group-hover:text-primary transition">T</span>
                 <div>
                     <span class="text-xl font-serif font-bold text-primary tracking-tight block leading-none">
@@ -54,67 +60,16 @@
                 </div>
             </a>
 
-            <a href="index.html" class="text-sm font-bold text-primary hover:text-secondary inline-flex items-center gap-2">
+            <a href="/index.html" class="text-sm font-bold text-primary hover:text-secondary inline-flex items-center gap-2">
                 <i class="fas fa-arrow-left text-xs"></i>
                 <span>Back to Portfolio</span>
             </a>
         </div>
     </header>
 
-    <!-- Main 404 Content -->
-    <main class="flex-1 flex items-center justify-center px-6 py-16">
-        <div class="max-w-2xl w-full text-center">
-            <div class="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-primary text-accent text-3xl shadow-lg mb-6">
-                <i class="fas fa-compass"></i>
-            </div>
-
-            <p class="text-xs font-extrabold uppercase tracking-widest text-secondary bg-primary/5 inline-block px-3.5 py-1.5 rounded-full mb-3">
-                Error 404 • Page Not Found
-            </p>
-
-            <h1 class="text-4xl sm:text-5xl font-serif font-bold text-primary mb-4">
-                পাতাটি খুঁজে পাওয়া যায়নি
-            </h1>
-
-            <p class="text-slate-600 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-8">
-                The page or link you followed may have been moved, renamed, or is temporarily unavailable. You can jump directly to any section of <strong>Md. Towhiddjjaman’s</strong> portfolio below.
-            </p>
-
-            <!-- Primary Actions -->
-            <div class="flex flex-wrap items-center justify-center gap-4 mb-12">
-                <a href="index.html" class="px-7 py-3.5 bg-primary text-white font-bold rounded-xl hover:bg-accent hover:text-primary transition shadow-md inline-flex items-center gap-2">
-                    <i class="fas fa-home"></i>
-                    <span>Go to Homepage</span>
-                </a>
-                <a href="mailto:hello@towhiddjjaman.com" class="px-7 py-3.5 bg-white border border-slate-300 text-primary font-bold rounded-xl hover:border-primary transition shadow-sm inline-flex items-center gap-2">
-                    <i class="fas fa-envelope text-accent"></i>
-                    <span>Contact Direct</span>
-                </a>
-            </div>
-
-            <!-- Quick Section Jump Links -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm text-left">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4">Quick Portfolio Sections</h2>
-                <div class="grid sm:grid-cols-2 gap-3 text-sm font-semibold">
-                    <a href="index.html#about" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
-                        <span><span class="text-accent mr-2">&raquo;</span> About &amp; Journey</span>
-                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
-                    </a>
-                    <a href="index.html#leadership" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
-                        <span><span class="text-accent mr-2">&raquo;</span> Leadership &amp; ISU Role</span>
-                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
-                    </a>
-                    <a href="index.html#gallery" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
-                        <span><span class="text-accent mr-2">&raquo;</span> Event Gallery</span>
-                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
-                    </a>
-                    <a href="index.html#media" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
-                        <span><span class="text-accent mr-2">&raquo;</span> Featured Media &amp; Talks</span>
-                        <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
+    <!-- Dynamic Main Content -->
+    <main id="main-content" class="flex-1 flex items-center justify-center px-6 py-14">
+        <div class="text-center text-slate-500 text-sm">Verifying link...</div>
     </main>
 
     <!-- Footer -->
@@ -124,5 +79,168 @@
             <p>Email: <a href="mailto:hello@towhiddjjaman.com" class="text-accent hover:underline">hello@towhiddjjaman.com</a></p>
         </div>
     </footer>
+
+    <script>
+        // 01 থেকে 15 পর্যন্ত ভলান্টিয়ারদের নাম চাইলে এখানে বসিয়ে দিতে পারেন
+        const volunteers = {
+            "01": { name: "Volunteer 01", role: "Event Volunteer" },
+            "02": { name: "Volunteer 02", role: "Event Volunteer" },
+            "03": { name: "Volunteer 03", role: "Event Volunteer" },
+            "04": { name: "Volunteer 04", role: "Event Volunteer" },
+            "05": { name: "Volunteer 05", role: "Event Volunteer" },
+            "06": { name: "Volunteer 06", role: "Event Volunteer" },
+            "07": { name: "Volunteer 07", role: "Event Volunteer" },
+            "08": { name: "Volunteer 08", role: "Event Volunteer" },
+            "09": { name: "Volunteer 09", role: "Event Volunteer" },
+            "10": { name: "Volunteer 10", role: "Event Volunteer" },
+            "11": { name: "Volunteer 11", role: "Event Volunteer" },
+            "12": { name: "Volunteer 12", role: "Event Volunteer" },
+            "13": { name: "Volunteer 13", role: "Event Volunteer" },
+            "14": { name: "Volunteer 14", role: "Event Volunteer" },
+            "15": { name: "Volunteer 15", role: "Event Volunteer" }
+        };
+
+        const path = window.location.pathname.toLowerCase();
+        const match = path.match(/\/team\/ta-v-(0[1-9]|1[0-5])\/?$/);
+        const mainEl = document.getElementById("main-content");
+
+        if (match) {
+            const code = match[1];
+            const idFormatted = `TA-V-${code}`;
+            const person = volunteers[code] || { name: `Volunteer ${code}`, role: "Event Volunteer" };
+
+            document.title = `${idFormatted} — Authorized Volunteer | Career Meetup Dhaka 2026`;
+
+            const ogTitle = document.querySelector('meta[property="og:title"]');
+            const ogDesc = document.querySelector('meta[property="og:description"]');
+            if (ogTitle) ogTitle.setAttribute("content", `${idFormatted} • Authorized Volunteer | Career Meetup Dhaka 2026`);
+            if (ogDesc) ogDesc.setAttribute("content", `${person.name} (${idFormatted}) — Verified volunteer for Career Meetup Dhaka 2026 on 18 December 2026 at YESDI Campus, Savar.`);
+
+            mainEl.innerHTML = `
+                <div class="max-w-md w-full">
+                    <div class="text-center mb-6">
+                        <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-emerald-700 bg-emerald-100 border border-emerald-200 px-4 py-1.5 rounded-full">
+                            <i class="fas fa-circle-check"></i>
+                            <span>Authorized Volunteer</span>
+                        </span>
+                        <h1 class="font-bangla text-2xl sm:text-3xl font-bold text-primary mt-3">
+                            অনুমোদিত ভলান্টিয়ার পরিচয়পত্র
+                        </h1>
+                    </div>
+
+                    <!-- ID Card Preview -->
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-lg overflow-hidden">
+                        <div class="bg-primary px-6 py-4 flex items-center justify-between border-b-4 border-accent">
+                            <div>
+                                <p class="text-[11px] font-bold uppercase tracking-widest text-accent">Towhid Associates</p>
+                                <p class="text-white font-bold text-sm mt-0.5">Career Meetup Dhaka 2026</p>
+                            </div>
+                            <span class="w-10 h-10 rounded-xl bg-accent text-primary font-serif font-bold flex items-center justify-center text-base shadow">
+                                ${code}
+                            </span>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Volunteer Name</p>
+                                    <h2 class="text-xl font-bold text-primary mt-0.5">${person.name}</h2>
+                                    <p class="text-xs font-medium text-slate-500 mt-0.5">${person.role}</p>
+                                </div>
+                                <div class="text-right bg-light border border-slate-200/80 px-3.5 py-2 rounded-xl">
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">ID Code</span>
+                                    <span class="font-bold text-sm text-primary tracking-wide">${idFormatted}</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 space-y-2.5 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-calendar-check text-accent mt-1 w-4 text-center"></i>
+                                    <div>
+                                        <span class="text-slate-400 text-xs block">Event Name &amp; Date</span>
+                                        <span class="font-semibold text-slate-800">Career Meetup Dhaka 2026 • 18 December 2026</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-location-dot text-accent mt-1 w-4 text-center"></i>
+                                    <div>
+                                        <span class="text-slate-400 text-xs block">Venue</span>
+                                        <span class="font-semibold text-slate-800">YESDI Campus, Akran, Birulia, Savar, Dhaka</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <i class="fas fa-shield-halved text-accent mt-1 w-4 text-center"></i>
+                                    <div>
+                                        <span class="text-slate-400 text-xs block">Verification Status</span>
+                                        <span class="font-semibold text-emerald-700">Active &amp; Verified by Towhid Associates</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                                <a href="/index.html" class="w-full py-2.5 px-4 bg-primary text-white text-xs sm:text-sm font-bold rounded-xl hover:bg-accent hover:text-primary transition text-center inline-flex items-center justify-center gap-2">
+                                    <i class="fas fa-globe"></i>
+                                    <span>Official Website</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        } else {
+            mainEl.innerHTML = `
+                <div class="max-w-2xl w-full text-center">
+                    <div class="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-primary text-accent text-3xl shadow-lg mb-6">
+                        <i class="fas fa-compass"></i>
+                    </div>
+
+                    <p class="text-xs font-extrabold uppercase tracking-widest text-secondary bg-primary/5 inline-block px-3.5 py-1.5 rounded-full mb-3">
+                        Error 404 • Page Not Found
+                    </p>
+
+                    <h1 class="font-bangla text-4xl sm:text-5xl font-bold text-primary mb-4">
+                        পাতাটি খুঁজে পাওয়া যায়নি
+                    </h1>
+
+                    <p class="text-slate-600 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-8">
+                        The page or link you followed may have been moved, renamed, or is temporarily unavailable. You can jump directly to any section of <strong>Md. Towhiddjjaman’s</strong> portfolio below.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center gap-4 mb-12">
+                        <a href="/index.html" class="px-7 py-3.5 bg-primary text-white font-bold rounded-xl hover:bg-accent hover:text-primary transition shadow-md inline-flex items-center gap-2">
+                            <i class="fas fa-home"></i>
+                            <span>Go to Homepage</span>
+                        </a>
+                        <a href="mailto:hello@towhiddjjaman.com" class="px-7 py-3.5 bg-white border border-slate-300 text-primary font-bold rounded-xl hover:border-primary transition shadow-sm inline-flex items-center gap-2">
+                            <i class="fas fa-envelope text-accent"></i>
+                            <span>Contact Direct</span>
+                        </a>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm text-left">
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4">Quick Portfolio Sections</h2>
+                        <div class="grid sm:grid-cols-2 gap-3 text-sm font-semibold">
+                            <a href="/index.html#about" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                                <span><span class="text-accent mr-2">&raquo;</span> About &amp; Journey</span>
+                                <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                            </a>
+                            <a href="/index.html#leadership" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                                <span><span class="text-accent mr-2">&raquo;</span> Leadership &amp; ISU Role</span>
+                                <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                            </a>
+                            <a href="/index.html#gallery" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                                <span><span class="text-accent mr-2">&raquo;</span> Event Gallery</span>
+                                <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                            </a>
+                            <a href="/index.html#media" class="p-3 rounded-xl bg-light hover:bg-primary hover:text-white transition flex items-center justify-between group">
+                                <span><span class="text-accent mr-2">&raquo;</span> Featured Media &amp; Talks</span>
+                                <i class="fas fa-arrow-right text-xs opacity-60 group-hover:opacity-100"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
 </body>
 </html>
