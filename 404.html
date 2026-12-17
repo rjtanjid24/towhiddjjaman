@@ -6,10 +6,15 @@
     <title>404 — Page Not Found | Md. Towhiddjjaman</title>
     <meta name="robots" content="noindex, follow">
 
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/rjtanjid24/towhiddjjaman/0a9db3e74b36d8426917048dd60403e20693a453/associates/assets/images/logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/rjtanjid24/towhiddjjaman/0a9db3e74b36d8426917048dd60403e20693a453/associates/assets/images/logo.png">
+
     <!-- Link Preview / Open Graph Meta -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Volunteer ID Verification | Career Meetup Dhaka 2026">
     <meta property="og:description" content="Official volunteer verification card for Career Meetup Dhaka 2026 by Towhid Associates (18 December 2026, YESDI Campus, Savar).">
+    <meta property="og:image" content="https://raw.githubusercontent.com/rjtanjid24/towhiddjjaman/0a9db3e74b36d8426917048dd60403e20693a453/associates/assets/images/logo.png">
     <meta property="og:site_name" content="Md. Towhiddjjaman | Towhid Associates">
 
     <!-- Tailwind CSS -->
@@ -81,6 +86,8 @@
     </footer>
 
     <script>
+        const logoUrl = "https://raw.githubusercontent.com/rjtanjid24/towhiddjjaman/0a9db3e74b36d8426917048dd60403e20693a453/associates/assets/images/logo.png";
+
         // 01 থেকে 15 পর্যন্ত ভলান্টিয়ারদের নাম চাইলে এখানে বসিয়ে দিতে পারেন
         const volunteers = {
             "01": { name: "Volunteer 01", role: "Event Volunteer" },
@@ -129,25 +136,31 @@
                     </div>
 
                     <!-- ID Card Preview -->
-                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-lg overflow-hidden">
-                        <div class="bg-primary px-6 py-4 flex items-center justify-between border-b-4 border-accent">
-                            <div>
-                                <p class="text-[11px] font-bold uppercase tracking-widest text-accent">Towhid Associates</p>
-                                <p class="text-white font-bold text-sm mt-0.5">Career Meetup Dhaka 2026</p>
+                    <div class="relative bg-white rounded-2xl border border-slate-200/90 shadow-lg overflow-hidden">
+                        <!-- Watermark -->
+                        <img src="${logoUrl}" alt="" aria-hidden="true" class="pointer-events-none select-none w-56 h-56 object-contain opacity-[0.06] absolute right-4 bottom-6 z-0">
+
+                        <div class="relative z-10 bg-primary px-6 py-4 flex items-center justify-between border-b-4 border-accent">
+                            <div class="flex items-center gap-3">
+                                <img src="${logoUrl}" alt="Towhid Associates Logo" class="w-9 h-9 rounded-lg bg-white p-1 object-contain shrink-0">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-accent">Towhid Associates</p>
+                                    <p class="text-white font-bold text-sm mt-0.5">Career Meetup Dhaka 2026</p>
+                                </div>
                             </div>
-                            <span class="w-10 h-10 rounded-xl bg-accent text-primary font-serif font-bold flex items-center justify-center text-base shadow">
+                            <span class="w-10 h-10 rounded-xl bg-accent text-primary font-serif font-bold flex items-center justify-center text-base shadow shrink-0">
                                 ${code}
                             </span>
                         </div>
 
-                        <div class="p-6">
+                        <div class="relative z-10 p-6">
                             <div class="flex items-center justify-between gap-3 pb-4 border-b border-slate-100">
                                 <div>
                                     <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Volunteer Name</p>
                                     <h2 class="text-xl font-bold text-primary mt-0.5">${person.name}</h2>
                                     <p class="text-xs font-medium text-slate-500 mt-0.5">${person.role}</p>
                                 </div>
-                                <div class="text-right bg-light border border-slate-200/80 px-3.5 py-2 rounded-xl">
+                                <div class="text-right bg-light/90 border border-slate-200/80 px-3.5 py-2 rounded-xl shrink-0">
                                     <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">ID Code</span>
                                     <span class="font-bold text-sm text-primary tracking-wide">${idFormatted}</span>
                                 </div>
